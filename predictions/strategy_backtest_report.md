@@ -20,15 +20,14 @@
 - 3M: plans 1, target 100.0%, mean partial 48.55%
 - 9M: plans 1, target 0.0%, mean partial 20.98%
 - 24M: plans 4, target 0.0%, mean partial -3.03%
-- 18M: plans 4, target 75.0%, mean partial 13.16%
-- 36M: plans 1, target 0.0%, mean partial -8.04%
+- 18M: plans 5, target 60.0%, mean partial 9.46%
 
 ## Partial-position outcome
-- Mean: 5.97%
+- Mean: 6.15%
 - Median: 2.56%
 - Positive outcome rate: 60.0%
-- Mean additional capital deployed: ₹13,602
-- Median additional capital deployed: ₹10,320
+- Mean additional capital deployed: ₹14,104
+- Median additional capital deployed: ₹10,741
 
 ## V6 changes
 - Blocks new averaging plans when the decision-date trend is deteriorating.
