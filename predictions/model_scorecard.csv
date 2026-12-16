@@ -1,1 +1,3 @@
 symbol,name,horizon,completed,mae,rmse,direction_accuracy,bias,break_even_rate,last_evaluated_date
+IREDA.NS,Indian Renewable Energy,3M,1,0.1326498738502328,0.1326498738502328,0.0,0.1326498738502328,,2026-12-16
+OLAELEC.NS,Ola Electric Mobility,3M,1,0.3420031731742012,0.3420031731742012,0.0,-0.3420031731742012,,2026-12-16
