@@ -39,12 +39,12 @@ Averaging scenarios: see predictions/averaging_scenarios.csv
 - First forecast horizon at/above purchase price: 36M
 
 - 3M: ₹17.75 | model=historical_median | error band=±20.21%
-- 6M: ₹17.42 | model=historical_median | error band=±14.98%
+- 6M: ₹17.39 | model=historical_median | error band=±15.05%
 - 9M: ₹16.97 | model=historical_median | error band=±23.03%
-- 12M: ₹20.05 | model=extra_trees | error band=±21.68%
-- 18M: ₹13.91 | model=historical_median | error band=±22.08%
-- 24M: ₹21.19 | model=extra_trees | error band=±15.14%
-- 36M: ₹31.57 | model=hist | error band=±12.58%
+- 12M: ₹19.88 | model=extra_trees | error band=±21.66%
+- 18M: ₹13.81 | model=historical_median | error band=±21.88%
+- 24M: ₹21.08 | model=extra_trees | error band=±15.07%
+- 36M: ₹31.13 | model=hist | error band=±12.79%
 
 Dividend data: upcoming and historical analysis are in the report CSV.
 Averaging scenarios: see predictions/averaging_scenarios.csv
@@ -58,11 +58,11 @@ Averaging scenarios: see predictions/averaging_scenarios.csv
 
 - 3M: ₹1281.10 | model=historical_median | error band=±13.20%
 - 6M: ₹1303.53 | model=historical_median | error band=±21.97%
-- 9M: ₹1367.98 | model=extra_trees | error band=±19.02%
-- 12M: ₹1502.11 | model=hist | error band=±26.03%
-- 18M: ₹1359.62 | model=hist | error band=±33.73%
-- 24M: ₹1518.25 | model=extra_trees | error band=±37.53%
-- 36M: ₹2244.74 | model=historical_median | error band=±43.22%
+- 9M: ₹1364.19 | model=extra_trees | error band=±19.02%
+- 12M: ₹1510.22 | model=hist | error band=±26.03%
+- 18M: ₹1344.05 | model=hist | error band=±33.73%
+- 24M: ₹1510.35 | model=extra_trees | error band=±37.53%
+- 36M: ₹2245.16 | model=historical_median | error band=±43.14%
 
 Dividend data: upcoming and historical analysis are in the report CSV.
 Averaging scenarios: see predictions/averaging_scenarios.csv
@@ -74,13 +74,13 @@ Averaging scenarios: see predictions/averaging_scenarios.csv
 - Current P/L: ₹-1286.48
 - First forecast horizon at/above purchase price: 18M
 
-- 3M: ₹325.40 | model=historical_median | error band=±15.08%
+- 3M: ₹331.08 | model=historical_median | error band=±15.08%
 - 6M: ₹347.43 | model=historical_median | error band=±23.41%
 - 9M: ₹347.22 | model=historical_median | error band=±19.87%
-- 12M: ₹364.31 | model=historical_median | error band=±19.03%
-- 18M: ₹422.50 | model=historical_median | error band=±28.07%
-- 24M: ₹408.72 | model=historical_median | error band=±47.29%
-- 36M: ₹493.45 | model=historical_median | error band=±57.52%
+- 12M: ₹364.59 | model=historical_median | error band=±19.03%
+- 18M: ₹422.75 | model=historical_median | error band=±28.07%
+- 24M: ₹408.29 | model=historical_median | error band=±47.29%
+- 36M: ₹494.06 | model=historical_median | error band=±57.47%
 
 Dividend data: upcoming and historical analysis are in the report CSV.
 Averaging scenarios: see predictions/averaging_scenarios.csv
@@ -92,12 +92,12 @@ Averaging scenarios: see predictions/averaging_scenarios.csv
 - Current P/L: ₹-2429.00
 - First forecast horizon at/above purchase price: Not reached in available forecast
 
-- 3M: ₹103.79 | model=extra_trees | error band=±6.72%
-- 6M: ₹102.06 | model=historical_median | error band=±9.01%
-- 9M: ₹81.94 | model=hist | error band=±2.31%
-- 12M: ₹80.62 | model=extra_trees | error band=±2.65%
-- 18M: ₹70.70 | model=hist | error band=±3.88%
-- 24M: ₹69.02 | model=hist | error band=±7.34%
+- 3M: ₹104.00 | model=extra_trees | error band=±6.88%
+- 6M: ₹101.91 | model=historical_median | error band=±9.04%
+- 9M: ₹82.15 | model=hist | error band=±2.30%
+- 12M: ₹80.60 | model=extra_trees | error band=±2.65%
+- 18M: ₹70.17 | model=hist | error band=±3.88%
+- 24M: ₹68.77 | model=hist | error band=±7.34%
 - 36M: N/A — Insufficient history for target_36M: 0 labelled rows < 80
 
 Dividend data: upcoming and historical analysis are in the report CSV.
@@ -110,13 +110,13 @@ Averaging scenarios: see predictions/averaging_scenarios.csv
 - Current P/L: ₹-2562.00
 - First forecast horizon at/above purchase price: 18M
 
-- 3M: ₹71.35 | model=hist | error band=±12.89%
-- 6M: ₹69.28 | model=hist | error band=±29.55%
-- 9M: ₹71.79 | model=hist | error band=±59.58%
-- 12M: ₹77.67 | model=hist | error band=±74.04%
+- 3M: ₹71.11 | model=hist | error band=±12.89%
+- 6M: ₹68.52 | model=hist | error band=±28.16%
+- 9M: ₹69.22 | model=hist | error band=±59.58%
+- 12M: ₹75.91 | model=hist | error band=±74.04%
 - 18M: ₹139.17 | model=historical_median | error band=±205.32%
-- 24M: ₹102.21 | model=hist | error band=±56.97%
-- 36M: ₹676.37 | model=hist | error band=±302.56%
+- 24M: ₹94.76 | model=hist | error band=±56.04%
+- 36M: ₹679.78 | model=hist | error band=±302.56%
 
 Dividend data: upcoming and historical analysis are in the report CSV.
 Averaging scenarios: see predictions/averaging_scenarios.csv
@@ -134,7 +134,7 @@ Averaging scenarios: see predictions/averaging_scenarios.csv
 - 12M: ₹328.34 | model=historical_median | error band=±17.45%
 - 18M: ₹435.64 | model=historical_median | error band=±43.39%
 - 24M: ₹535.45 | model=historical_median | error band=±80.35%
-- 36M: ₹620.53 | model=extra_trees | error band=±157.00%
+- 36M: ₹621.77 | model=extra_trees | error band=±157.00%
 
 Dividend data: upcoming and historical analysis are in the report CSV.
 Averaging scenarios: see predictions/averaging_scenarios.csv
@@ -146,11 +146,11 @@ Averaging scenarios: see predictions/averaging_scenarios.csv
 - Current P/L: ₹-8729.60
 - First forecast horizon at/above purchase price: 24M
 
-- 3M: ₹194.38 | model=extra_trees | error band=±8.94%
-- 6M: ₹197.63 | model=extra_trees | error band=±21.50%
-- 9M: ₹179.80 | model=extra_trees | error band=±27.50%
-- 12M: ₹190.63 | model=extra_trees | error band=±24.31%
-- 18M: ₹202.76 | model=hist | error band=±29.78%
+- 3M: ₹194.18 | model=extra_trees | error band=±8.94%
+- 6M: ₹198.03 | model=extra_trees | error band=±21.50%
+- 9M: ₹178.60 | model=extra_trees | error band=±27.73%
+- 12M: ₹185.58 | model=extra_trees | error band=±24.75%
+- 18M: ₹201.25 | model=hist | error band=±29.78%
 - 24M: ₹237.45 | model=historical_median | error band=±49.99%
 - 36M: ₹266.16 | model=historical_median | error band=±45.37%
 
@@ -164,12 +164,12 @@ Averaging scenarios: see predictions/averaging_scenarios.csv
 - Current P/L: ₹-11295.00
 - First forecast horizon at/above purchase price: 36M
 
-- 3M: ₹89.85 | model=extra_trees | error band=±18.12%
-- 6M: ₹80.38 | model=extra_trees | error band=±16.41%
-- 9M: ₹74.44 | model=extra_trees | error band=±26.21%
-- 12M: ₹72.27 | model=extra_trees | error band=±40.49%
-- 18M: ₹54.56 | model=hist | error band=±38.65%
-- 24M: ₹82.48 | model=hist | error band=±66.34%
+- 3M: ₹91.12 | model=extra_trees | error band=±18.12%
+- 6M: ₹80.51 | model=extra_trees | error band=±16.41%
+- 9M: ₹75.49 | model=extra_trees | error band=±26.21%
+- 12M: ₹73.94 | model=extra_trees | error band=±40.49%
+- 18M: ₹58.87 | model=hist | error band=±38.65%
+- 24M: ₹87.39 | model=hist | error band=±66.34%
 - 36M: ₹156.95 | model=historical_median | error band=±112.39%
 
 Dividend data: upcoming and historical analysis are in the report CSV.
@@ -182,11 +182,11 @@ Averaging scenarios: see predictions/averaging_scenarios.csv
 - Current P/L: ₹-56811.58
 - First forecast horizon at/above purchase price: Not reached in available forecast
 
-- 3M: ₹25.94 | model=historical_median | error band=±12.25%
-- 6M: ₹25.03 | model=historical_median | error band=±15.61%
-- 9M: ₹16.24 | model=hist | error band=±8.95%
+- 3M: ₹25.94 | model=historical_median | error band=±12.31%
+- 6M: ₹25.03 | model=historical_median | error band=±15.55%
+- 9M: ₹16.41 | model=hist | error band=±8.95%
 - 12M: ₹21.48 | model=extra_trees | error band=±4.71%
-- 18M: ₹16.36 | model=hist | error band=±2.97%
+- 18M: ₹16.32 | model=hist | error band=±2.97%
 - 24M: N/A — Insufficient history for target_24M: 23 labelled rows < 80
 - 36M: N/A — Insufficient history for target_36M: 0 labelled rows < 80
 
@@ -200,13 +200,13 @@ Averaging scenarios: see predictions/averaging_scenarios.csv
 - Current P/L: ₹-9730.90
 - First forecast horizon at/above purchase price: Not reached in available forecast
 
-- 3M: ₹156.94 | model=historical_median | error band=±20.75%
-- 6M: ₹149.74 | model=extra_trees | error band=±16.02%
-- 9M: ₹160.99 | model=historical_median | error band=±24.37%
-- 12M: ₹159.99 | model=historical_median | error band=±23.19%
-- 18M: ₹173.71 | model=historical_median | error band=±26.28%
-- 24M: ₹218.35 | model=extra_trees | error band=±28.42%
-- 36M: ₹245.38 | model=historical_median | error band=±41.79%
+- 3M: ₹156.97 | model=historical_median | error band=±20.75%
+- 6M: ₹149.00 | model=extra_trees | error band=±16.02%
+- 9M: ₹158.51 | model=historical_median | error band=±22.79%
+- 12M: ₹159.56 | model=historical_median | error band=±23.12%
+- 18M: ₹171.77 | model=historical_median | error band=±24.00%
+- 24M: ₹220.41 | model=extra_trees | error band=±29.50%
+- 36M: ₹242.17 | model=historical_median | error band=±42.94%
 
 Dividend data: upcoming and historical analysis are in the report CSV.
 Averaging scenarios: see predictions/averaging_scenarios.csv
@@ -218,13 +218,13 @@ Averaging scenarios: see predictions/averaging_scenarios.csv
 - Current P/L: ₹-3858.78
 - First forecast horizon at/above purchase price: Not reached in available forecast
 
-- 3M: ₹52.47 | model=extra_trees | error band=±17.32%
+- 3M: ₹51.54 | model=extra_trees | error band=±17.32%
 - 6M: ₹52.07 | model=historical_median | error band=±29.42%
 - 9M: ₹52.17 | model=historical_median | error band=±35.31%
 - 12M: ₹53.89 | model=historical_median | error band=±42.65%
 - 18M: ₹60.91 | model=historical_median | error band=±66.42%
-- 24M: ₹68.97 | model=historical_median | error band=±88.09%
-- 36M: ₹94.20 | model=historical_median | error band=±96.23%
+- 24M: ₹68.85 | model=historical_median | error band=±88.09%
+- 36M: ₹94.34 | model=historical_median | error band=±96.59%
 
 Dividend data: upcoming and historical analysis are in the report CSV.
 Averaging scenarios: see predictions/averaging_scenarios.csv
@@ -237,11 +237,11 @@ Averaging scenarios: see predictions/averaging_scenarios.csv
 - First forecast horizon at/above purchase price: Not reached in available forecast
 
 - 3M: ₹14.85 | model=historical_median | error band=±26.45%
-- 6M: ₹15.69 | model=historical_median | error band=±27.32%
+- 6M: ₹15.68 | model=historical_median | error band=±27.31%
 - 9M: ₹14.15 | model=historical_median | error band=±42.49%
-- 12M: ₹23.08 | model=extra_trees | error band=±61.50%
-- 18M: ₹18.97 | model=historical_median | error band=±129.60%
-- 24M: ₹19.72 | model=hist | error band=±103.56%
+- 12M: ₹23.15 | model=extra_trees | error band=±61.50%
+- 18M: ₹18.98 | model=historical_median | error band=±129.72%
+- 24M: ₹20.50 | model=hist | error band=±103.56%
 - 36M: ₹38.01 | model=historical_median | error band=±146.79%
 
 Dividend data: upcoming and historical analysis are in the report CSV.
@@ -254,13 +254,13 @@ Averaging scenarios: see predictions/averaging_scenarios.csv
 - Current P/L: ₹-28865.20
 - First forecast horizon at/above purchase price: Not reached in available forecast
 
-- 3M: ₹419.64 | model=extra_trees | error band=±10.52%
+- 3M: ₹422.03 | model=extra_trees | error band=±10.51%
 - 6M: ₹425.50 | model=historical_median | error band=±21.31%
 - 9M: ₹422.09 | model=historical_median | error band=±32.40%
 - 12M: ₹486.39 | model=historical_median | error band=±48.64%
 - 18M: ₹554.50 | model=historical_median | error band=±68.18%
 - 24M: ₹526.67 | model=historical_median | error band=±70.90%
-- 36M: ₹901.91 | model=hist | error band=±114.45%
+- 36M: ₹863.87 | model=hist | error band=±114.45%
 
 Dividend data: upcoming and historical analysis are in the report CSV.
 Averaging scenarios: see predictions/averaging_scenarios.csv
@@ -273,9 +273,9 @@ Averaging scenarios: see predictions/averaging_scenarios.csv
 - First forecast horizon at/above purchase price: Not reached in available forecast
 
 - 3M: ₹3.34 | model=historical_median | error band=±15.24%
-- 6M: ₹3.43 | model=historical_median | error band=±21.60%
-- 9M: ₹2.36 | model=hist | error band=±54.31%
-- 12M: ₹3.09 | model=extra_trees | error band=±49.47%
+- 6M: ₹3.44 | model=historical_median | error band=±21.60%
+- 9M: ₹2.41 | model=hist | error band=±54.31%
+- 12M: ₹3.05 | model=extra_trees | error band=±49.47%
 - 18M: ₹3.76 | model=historical_median | error band=±55.81%
 - 24M: ₹4.17 | model=historical_median | error band=±65.43%
 - 36M: ₹3.36 | model=historical_median | error band=±59.09%
